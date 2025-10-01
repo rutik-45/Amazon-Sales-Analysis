@@ -62,8 +62,8 @@ If GitHub does not render the notebooks, use these nbviewer links:
 
 ## 📈 Key Insights  
 
-- Total orders ~112K, total sales ~₹78M  
-- Average order value: ₹695  
+- Total orders ~112K, total sales ~78M INR  
+- Average order value: 695 INR  
 - Top categories and states identified  
 - Fulfillment method and B2B vs Non-B2B sales distribution analyzed  
 - Actionable recommendations for sales strategy and customer engagement  
