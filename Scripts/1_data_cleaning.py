@@ -1,7 +1,6 @@
 # data_cleaning.py
 # -------------------------------------------------
-# Loads the raw dataset, cleans it exactly like notebook,
-# and saves the cleaned version for analysis.
+# Loads the raw dataset, and saves the cleaned version for analysis.
 # -------------------------------------------------
 
 import pandas as pd
@@ -20,7 +19,7 @@ except:
 
 print(f"Initial Shape: {df.shape}")
 
-# Step 2: Drop useless columns (same as notebook)
+# Step 2: Drop useless columns 
 df = df.drop(columns=["index", "New", "PendingS"], errors="ignore")
 
 # Step 3: Convert Date column to datetime
@@ -30,12 +29,12 @@ df["date"] = pd.to_datetime(df["Date"], errors="coerce")
 df["qty"] = pd.to_numeric(df["Qty"], errors="coerce")
 df["amount"] = pd.to_numeric(df["Amount"], errors="coerce")
 
-# Step 5: Handle missing values (same as notebook)
+# Step 5: Handle missing values 
 df = df.dropna(subset=["date", "amount", "qty", "ship-city", "ship-state", "ship-country"])
 print("Missing values handled successfully")
 print(f"Remaining shape: {df.shape}")
 
-# Step 6: Remove duplicates (same as notebook)
+# Step 6: Remove duplicates 
 before = df.shape[0]
 df = df.drop_duplicates()
 after = df.shape[0]

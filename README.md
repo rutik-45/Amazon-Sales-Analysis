@@ -1,96 +1,87 @@
 📊 Amazon Sales Analysis Project
 
-This project was completed as part of my Data Analyst Internship at InnoByte Services.
-The aim of this project is to analyze Amazon sales data and generate insights that can help improve sales strategies, inventory management, and customer satisfaction.
 
-📂 Project Structure
+This project analyzes Amazon sales transactions to extract actionable insights for business decision-making.  
+The dataset includes order details such as product categories, sizes, quantities, sales amount, fulfillment methods, and customer locations.  
+
+---
+
+## 📂 Folder Structure  
+
 ├── Data/
-│   ├── Amazon_Sale_Report.csv        # Raw dataset
-│   └── amazon_sales_cleaned.csv      # Cleaned dataset
+│ ├── Amazon_Sale_Report.csv # Raw dataset (large file, may not preview on GitHub)
+│ └── amazon_sales_cleaned.csv # Cleaned dataset
 │
 ├── Notebooks/
-│   ├── 1_data_cleaning.ipynb         # Data cleaning process
-│   └── 2_data_analysis.ipynb         # Analysis and visualization
+│ ├── 1_data_cleaning.ipynb # Jupyter notebook for cleaning
+│ └── 2_data_analysis.ipynb # Jupyter notebook for analysis
 │
 ├── Scripts/
-│   ├── 1_data_cleaning.py            # Script for data cleaning
-│   └── 2_data_analysis.py            # Script for data analysis
+│ ├── 1_data_cleaning.py # Python script version of cleaning
+│ └── 2_data_analysis.py # Python script version of analysis
 │
 ├── Outputs/
-│   ├── Charts/                       # All charts saved as PNG
-│   └── amazon_sales_cleaned.csv      # Cleaned data file
+│ └── charts/ # All generated visualizations
 │
 ├── Documentation/
-│   └── Project_Report.pdf            # Final project report
+│ ├── Project_Report.docx # Internship report (Word)
+│ └── Project_Report.pdf # Internship report (PDF)
 │
-└── README.md                         # Project overview
+└── README.md # Project overview
 
-🎯 Key Objectives
+yaml
+Copy code
 
-1.Sales Overview → Track overall sales performance, trends, and revenue patterns.
+---
 
-2.Product Analysis → Identify popular product categories and sizes.
+## 📄 Documentation  
 
-3.Fulfillment Analysis → Evaluate fulfillment methods and their effectiveness.
+- [📥 Download Project Report (DOCX)](Documentation/Project_Report.docx)  
+- [📥 Download Project Report (PDF)](Documentation/Project_Report.pdf)  
 
-4.Customer Segmentation → Segment customers based on buying behavior.
+---
 
-5.Geographical Analysis → Understand sales distribution by states and cities.
+## 📊 Data  
 
-6.Business Insights → Recommend strategies for growth and efficiency.
+⚠️ **Note:** The datasets are large and may not preview directly on GitHub.  
+Please download to view locally.  
 
-🛠️ Steps Followed
+- [Download Raw Dataset (CSV)](Data/Amazon_Sale_Report.csv)  
+- [Download Cleaned Dataset (CSV)](Data/amazon_sales_cleaned.csv)  
 
--Cleaned and preprocessed the dataset (removed missing values, duplicates, handled data types).
+---
 
--Performed exploratory data analysis (EDA) using pandas, matplotlib, and seaborn.
+## 🧾 Jupyter Notebooks  
 
--Built meaningful visualizations to highlight trends and insights.
+If GitHub does not render the notebooks, use these nbviewer links:  
 
--Summarized results into actionable recommendations.
+- [📓 Data Cleaning Notebook](https://nbviewer.org/github/rutik-45/Amazon-Sales-Analysis/blob/main/Notebooks/1_data_cleaning.ipynb)  
+- [📓 Data Analysis Notebook](https://nbviewer.org/github/rutik-45/Amazon-Sales-Analysis/blob/main/Notebooks/2_data_analysis.ipynb)  
 
-📊 Key Insights
+---
 
--Total Sales Revenue: 78M+ INR from ~113K orders.
+## 📈 Key Insights  
 
--Average Order Value (AOV): ~695 INR.
+- Total orders ~112K, total sales ~₹78M  
+- Average order value: ₹695  
+- Top categories and states identified  
+- Fulfillment method and B2B vs Non-B2B sales distribution analyzed  
+- Actionable recommendations for sales strategy and customer engagement  
 
--High-value customers (1000+ INR per order) generate a large share of revenue.
+---
 
--Some states and cities dominate sales → scope to expand in underperforming regions.
+## ✅ Deliverables  
 
--Specific product categories and sizes are highly popular → important for inventory planning.
+✔️ Cleaned dataset  
+✔️ Analysis notebooks & scripts  
+✔️ Visualizations (charts saved in Outputs)  
+✔️ Internship project report (Word & PDF)  
 
-🚀 How to Run
+---
 
-1.Clone/download this project folder.
+## 🙌 Acknowledgement  
 
-2.Open the Scripts/ folder.
-
-3Run the following commands:
-
-python 1_data_cleaning.py
-python 2_data_analysis.py
-
-
-Cleaned data and charts will be saved in the Outputs/ folder.
-
-🏁 Deliverables
-
--Cleaned dataset (amazon_sales_cleaned.csv)
-
--Jupyter notebooks (step-by-step cleaning and analysis)
-
--Python scripts (automated process)
-
--Visualizations (saved charts)
-
--Final report with insights & recommendations
-
-✨ Conclusion
-
-This project provided hands-on experience in data cleaning, EDA, visualization, and deriving insights.
-The findings can guide better sales strategies, improve inventory decisions, and help understand customer preferences.
+Special thanks to **InnoByte Services** for providing the opportunity to work on this internship project and gain hands-on experience in data analysis.
 
 👩‍💻 Internship: Data Analyst Intern @ InnoByte Services
 📅 Duration: Sept 20, 2025 – Oct 20, 2025
